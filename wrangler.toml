@@ -3,9 +3,9 @@ main = "worker/index.js"
 compatibility_date = "2026-11-01"
 
 [vars]
-ALLOWED_ORIGINS = "https://YOUR_NAME.github.io"
-HCAPTCHA_SITEKEY = "REPLACE_WITH_PUBLIC_SITEKEY"
-ALLOWED_HOSTNAMES = "YOUR_NAME.github.io"
+ALLOWED_ORIGINS = "https://keidat.github.io"
+HCAPTCHA_SITEKEY = "9b0ce23e-66e2-45c6-8400-e29a90d25438"
+ALLOWED_HOSTNAMES = "keidat.github.io"
 
 [[durable_objects.bindings]]
 name = "ARENA"

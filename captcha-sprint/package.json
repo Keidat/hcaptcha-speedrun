@@ -1,0 +1,1 @@
+{"name":"captcha-sprint","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.mjs","dev":"node scripts/serve.mjs","worker:dev":"wrangler dev","deploy:worker":"wrangler deploy"},"devDependencies":{"wrangler":"^4.0.0"}}
