@@ -1,0 +1,16 @@
+name = "captcha-sprint-api"
+main = "worker/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://YOUR_NAME.github.io"
+HCAPTCHA_SITEKEY = "REPLACE_WITH_PUBLIC_SITEKEY"
+ALLOWED_HOSTNAMES = "YOUR_NAME.github.io"
+
+[[durable_objects.bindings]]
+name = "ARENA"
+class_name = "Arena"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Arena"]
